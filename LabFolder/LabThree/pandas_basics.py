@@ -9,7 +9,9 @@ df = pd.DataFrame({
     "score":   [88, 92, np.nan, 75, 64, 81],
     "hours":   [10, 12, 8, 6, 4, 9],
 })
-print(df.head(), df.info(), df.describe(), sep="\n\n")
+print(df.head())
+df.info()
+print(df.describe())
 
 # 2. Selecting & filtering
 print(df[["student", "score"]])
@@ -40,3 +42,4 @@ print(df.pivot_table(index="course", columns="passed", values="score", aggfunc="
 # 9. File I/O
 df.to_csv("students.csv", index=False)
 print(pd.read_csv("students.csv").shape)
+

@@ -11,6 +11,7 @@ My lab work for the course, built up lab by lab.
 | 3 | Data wrangling | `pandas`: DataFrame, groupby, merge, pivot | `LabFolder/LabThree` |
 | 4 | Visualisation | `matplotlib`, `seaborn` | `LabFolder/LabFour` |
 | 5 | Machine learning | `scikit-learn`: pipelines, metrics, CV | `LabFolder/LabFive` |
+| 6 | Generators & streaming | `yield`, generator expressions, pipelines | `LabFolder/LabSix` |
 
 ## Run it
 
